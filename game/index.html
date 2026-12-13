@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Moon — The Last Courier</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #EFE0BC; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Paper Moon: sail a paper boat through ink-canal mazes, carry the Moon Seal through the Moon Gate to the Moon Dock, and dodge the Ink Eel. WASD or arrow keys sail, click a canal to chart a course, space fires the lantern pulse."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
